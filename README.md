@@ -1,2 +1,2 @@
 # ERMV
-Code for "ERMV: Editing 4D Robotic Multi-view images to enhance embodied agents"
+The code will be released after the paper is accepted.
